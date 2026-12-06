@@ -3,6 +3,8 @@
 A TypeScript port of the code listings from Vlad Khononov's **Learning Domain-Driven Design** (O'Reilly, 2021).
 The original C# listings are at [vladikk/learning-ddd](https://github.com/vladikk/learning-ddd).
 
+> **Note:** This port was generated with AI assistance (Claude) and hasn't been reviewed by a human. It type-checks and its tests pass, but it may still contain mistakes. When in doubt, the book is the authority.
+
 Each file in `listings/` matches a listing in the book: `06-05.ts` is chapter 6, listing 5. The code stays close to the book's structure and names so you can read the two side by side. Where C# and TypeScript differ, it uses the TypeScript idiom and explains the change in a comment at the top of the file.
 
 ```bash
