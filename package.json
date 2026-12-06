@@ -1,0 +1,17 @@
+{
+  "name": "learning-ddd-ts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript port of the code listings from \"Learning Domain-Driven Design\" by Vlad Khononov",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
